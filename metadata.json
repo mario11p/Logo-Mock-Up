@@ -1,0 +1,5 @@
+{
+  "name": "Logo Mockup Generator",
+  "description": "An application to generate product mockups and place your logo on them using AI. Generate a product image, upload your logo, and let Gemini create a professional mockup for you.",
+  "requestFramePermissions": []
+}
